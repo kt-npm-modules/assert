@@ -1,5 +1,12 @@
 # @ktarmyshov/assert
 
+## 0.1.18
+
+### Patch Changes
+
+- d24aece: dependabot: dependency updates for PR #97
+- 23ea63f: dependabot: dependency updates for PR #99
+
 ## 0.1.17
 
 ### Patch Changes
